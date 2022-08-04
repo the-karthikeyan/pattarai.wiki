@@ -1,0 +1,1 @@
+[SOLID Principles](https://github.com/the-karthikeyan/pattarai/wiki/SOLID-principles)
